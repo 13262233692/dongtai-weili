@@ -1,0 +1,20 @@
+{
+  "name": "dongtai-weili-node-server",
+  "version": "1.0.0",
+  "description": "Real-time video frame processing server for particle detection and holography",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "mock-camera": "node src/mockCamera.js",
+    "stress-test": "node src/stressTest.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "serialport": "^12.0.0"
+  }
+}
